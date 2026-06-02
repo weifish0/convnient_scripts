@@ -15,9 +15,30 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  process.env.VERCEL_PROJECT_PRODUCTION_URL ??
+  process.env.VERCEL_URL ??
+  "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    siteUrl.startsWith("http") ? siteUrl : `https://${siteUrl}`,
+  ),
   title: "Convenient Scripts",
   description: "好用的各種小工具集合",
+  openGraph: {
+    title: "Convenient Scripts",
+    description: "好用的各種小工具集合",
+    siteName: "Convenient Scripts",
+    locale: "zh_TW",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Convenient Scripts",
+    description: "好用的各種小工具集合",
+  },
 };
 
 export default function RootLayout({
