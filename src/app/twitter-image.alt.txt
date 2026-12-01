@@ -1,1 +1,1 @@
-Convenient Scripts logo
+Convenient Scripts：好用的各種小工具集合，包含 Markdown 轉 PDF、QR Code、繁簡轉換等 9 個工具

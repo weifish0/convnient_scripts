@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="300" cy="-60" r="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7877C6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7877C6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="1100" cy="680" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#020617"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" x="80" y="126" width="112" height="112">
+  <defs>
+    <linearGradient id="cs-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="cs-shine" x1="32" y1="2" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#cs-bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#cs-shine)"/>
+  <path d="M17 21.5 29 32 17 42.5" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="33" y="39.5" width="15" height="6" rx="3" fill="#FFFFFF"/>
+  <path d="M46 10.5c.7 3.7 2.3 5.3 6 6-3.7.7-5.3 2.3-6 6-.7-3.7-2.3-5.3-6-6 3.7-.7 5.3-2.3 6-6Z" fill="#FCD34D"/>
+</svg>
+
+  <text x="80" y="330" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="64" letter-spacing="-1.5" fill="#F8FAFC">Convenient</text>
+  <text x="80" y="402" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="64" letter-spacing="-1.5" fill="#A5B4FC">Scripts</text>
+  <text x="80" y="460" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="28" fill="#CBD5E1">好用的各種小工具集合</text>
+  <text x="80" y="508" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#64748B">免安裝 · 瀏覽器直接處理 · 9 個實用工具</text>
+  <g>
+    <rect x="640" y="123" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="658" y="141" width="38" height="38" rx="11" fill="#6366F1"/>
+    <path d="M670 150h9l6 6v14h-15z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M674 161h7M674 165h5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="658" y="206" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">MD → PDF</text>
+    <text x="658" y="227" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">Markdown 轉 PDF</text>
+  </g>
+<g>
+    <rect x="808" y="123" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="826" y="141" width="38" height="38" rx="11" fill="#10B981"/>
+    <rect x="836" y="151" width="7" height="7" rx="1.5" fill="none" stroke="#fff" stroke-width="2.2"/><rect x="848" y="151" width="7" height="7" rx="1.5" fill="none" stroke="#fff" stroke-width="2.2"/><rect x="836" y="163" width="7" height="7" rx="1.5" fill="none" stroke="#fff" stroke-width="2.2"/><rect x="849" y="164" width="5" height="5" rx="1" fill="#fff"/>
+    <text x="826" y="206" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">QR Code</text>
+    <text x="826" y="227" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">客製化 QR Code</text>
+  </g>
+<g>
+    <rect x="976" y="123" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="994" y="141" width="38" height="38" rx="11" fill="#F43F5E"/>
+    <text x="1013" y="166.48" text-anchor="middle" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="18" fill="#fff">文</text>
+    <text x="994" y="206" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">繁簡轉換</text>
+    <text x="994" y="227" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">繁體簡體互轉</text>
+  </g>
+<g>
+    <rect x="640" y="255" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="658" y="273" width="38" height="38" rx="11" fill="#0EA5E9"/>
+    <text x="677" y="298.48" text-anchor="middle" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="18" fill="#fff">Aa</text>
+    <text x="658" y="338" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">文字統計</text>
+    <text x="658" y="359" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">字數與閱讀時間</text>
+  </g>
+<g>
+    <rect x="808" y="255" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="826" y="273" width="38" height="38" rx="11" fill="#F59E0B"/>
+    <rect x="835" y="284" width="20" height="16" rx="3" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M837 298l5-6 4 4 3-3 4 5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="826" y="338" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">圖片壓縮</text>
+    <text x="826" y="359" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">尺寸與品質調整</text>
+  </g>
+<g>
+    <rect x="976" y="255" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="994" y="273" width="38" height="38" rx="11" fill="#8B5CF6"/>
+    <text x="1013" y="298.48" text-anchor="middle" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="18" fill="#fff">#</text>
+    <text x="994" y="338" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">色碼轉換</text>
+    <text x="994" y="359" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">HEX · RGB · HSL</text>
+  </g>
+<g>
+    <rect x="640" y="387" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="658" y="405" width="38" height="38" rx="11" fill="#06B6D4"/>
+    <path d="M667 420v-6h6M681 414h6v6M687 428v6h-6M673 434h-6v-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M671 424h12" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="658" y="470" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">QR 掃描</text>
+    <text x="658" y="491" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">貼上即可解析</text>
+  </g>
+<g>
+    <rect x="808" y="387" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="826" y="405" width="38" height="38" rx="11" fill="#14B8A6"/>
+    <text x="845" y="430.48" text-anchor="middle" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="18" fill="#fff">M</text>
+    <text x="826" y="470" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">Mermaid</text>
+    <text x="826" y="491" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">圖表即時預覽</text>
+  </g>
+<g>
+    <rect x="976" y="387" width="152" height="116" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="994" y="405" width="38" height="38" rx="11" fill="#94A3B8"/>
+    <path d="M1009 415l-6 9 6 9M1017 415l6 9-6 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="994" y="470" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" fill="#F1F5F9">Meta Tags</text>
+    <text x="994" y="491" font-family="'Geist','PingFang TC','Noto Sans TC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#94A3B8">OG / SEO 標籤</text>
+  </g>
+</svg>

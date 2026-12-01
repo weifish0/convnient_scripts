@@ -1,6 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
-import logo from "@/logo.png";
+import { Logo } from "./Logo";
 import { tools } from "@/lib/tools";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -13,14 +12,7 @@ export function Navbar() {
             href="/"
             className="shrink-0 flex items-center gap-2 font-bold text-lg text-slate-800 dark:text-slate-100 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors drop-shadow-sm dark:drop-shadow-md"
           >
-            <Image
-              src={logo}
-              alt="Convenient Scripts logo"
-              width={32}
-              height={32}
-              className="h-8 w-8 rounded-md object-contain"
-              priority
-            />
+            <Logo className="h-8 w-8 shrink-0" />
             <span className="hidden sm:inline">Convenient Scripts</span>
           </Link>
           <div className="hidden md:flex min-w-0 gap-4 overflow-x-auto custom-scrollbar pr-2">
